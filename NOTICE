@@ -1,0 +1,20 @@
+seo-audit-ia
+============
+
+Este proyecto agrupa y adapta Agent Skills de código abierto publicadas bajo
+licencia MIT, más dos skills propias.
+
+Orquestador (seo-audit) y schema-markup — basados en:
+  marketingskills — Copyright (c) 2025 Corey Haines
+  https://github.com/coreyhaines31/marketingskills
+
+Sub-skills seo-* (seo-technical, seo-content, seo-page, seo-images,
+seo-sitemap, seo-backlinks, seo-geo, seo-local, seo-maps, seo-hreflang)
+— basadas en:
+  claude-seo — Copyright (c) 2026 agricidaniel
+  https://github.com/AgriciDaniel/claude-seo
+
+seo-baseline y seo-report — originales de este proyecto.
+
+Cuando una skill conserva su propio LICENSE.txt, se mantiene dentro de su
+carpeta. Todos los componentes son MIT. Ver LICENSE.

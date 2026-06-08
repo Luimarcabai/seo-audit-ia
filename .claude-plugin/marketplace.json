@@ -1,0 +1,19 @@
+{
+  "name": "seo-audit-ia",
+  "owner": {
+    "name": "Luis Martínez",
+    "url": "https://instagram.com/luimarc_ia"
+  },
+  "metadata": {
+    "description": "Sistema de auditoría SEO con IA para Claude Code: un orquestador que reparte el trabajo en skills especializadas y agrega una nota de salud SEO 0-100.",
+    "version": "1.0.0",
+    "repository": "https://github.com/Luimarcabai/seo-audit-ia"
+  },
+  "plugins": [
+    {
+      "name": "seo-audit",
+      "description": "Auditoría SEO completa con un comando: técnico, contenido, página, schema, sitemap, imágenes, enlaces, IA/GEO, local, maps e internacional. Orquestador /seo-audit + 14 skills.",
+      "source": "./"
+    }
+  ]
+}

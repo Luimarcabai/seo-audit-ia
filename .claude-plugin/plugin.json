@@ -1,0 +1,12 @@
+{
+  "name": "seo-audit",
+  "description": "Auditoría SEO completa con un comando para Claude Code. Orquestador /seo-audit + 14 skills especializadas. Nota de salud SEO 0-100 y plan de acción priorizado por impacto en negocio.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luis Martínez"
+  },
+  "homepage": "https://github.com/Luimarcabai/seo-audit-ia",
+  "repository": "https://github.com/Luimarcabai/seo-audit-ia",
+  "license": "MIT",
+  "skills": "./skills"
+}
